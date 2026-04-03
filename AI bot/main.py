@@ -3,7 +3,7 @@ import telebot
 import requests
 from model import get_class
 
-bot = telebot.TeleBot('8446414109:AAHyt-8VzJMEmQHSZnV_bRQ6kEzMRc4Lnn8')
+bot = telebot.TeleBot('insert token here')
 
 def get_duck_image_url():
     url = 'https://random-d.uk/api/random'
